@@ -26,8 +26,8 @@
 ### # 2022/01/07
 |                내용                 |                      비고                       | 담당자 | 완료 여부 |
 | :---------------------------------: | :---------------------------------------------: | :----: | :-------: |
-| awesome-readme 참고해서 readme 작성 | https://github.com/matiassingers/awesome-readme | ALL |     ✔️️     |
-|            git-wiki 구현            |                                                 | ALL |     ✔️️     |
+| awesome-readme 참고해서 readme 작성 | https://github.com/matiassingers/awesome-readme | ALL |     ♾️     |
+|            git-wiki 구현            |                                                 | ALL |     ♾️     |
 |    라벨 정하기, 마일스톤 정하기     |              Due date '2022/01/09'              |  ALL   |     ✔️️     |
 |        CI/CD 파이프라인 구축        |              Due date '2022/01/09'              | 강준호 |     ✔️️     |
 
