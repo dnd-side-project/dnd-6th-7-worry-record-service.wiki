@@ -38,3 +38,16 @@
 | :---------------------------------: | :---------------------------------------------: | :----: | :-------: |
 | ERD 설계 - 유저 로그인               |https://github.com/dnd-side-project/dnd-6th-7-worry-record-service/issues/3 | ALL |     ✔️     |
 | Spring Security + JWT를 사용해서 OAuth2 Kakao Login 구현  |  https://github.com/dnd-side-project/dnd-6th-7-worry-record-service/issues/4 | ALL |  ✔️  |
+
+<br><hr>
+
+### # 2022/01/28
+
+|                    내용                    |         비고          | 담당자 | 완료 여부 |
+| :----------------------------------------: | :-------------------: | :----: | :-------: |
+|       카카오 로그인 다시 구현해보기        | Due date '2022/02/03' | 강준호 |     ❌     |
+| EB에 서버 안정적으로 배포할 수 있도록 세팅 | Due date '2022/02/03' | 강준호 |     ❌     |
+|             통신용 API 라우팅              | Due date '2022/02/03' | 강준호 |     ❌     |
+|         테스트 코드 확실하게 작성          | Due date '2022/02/03' | 최승준 |     ✔️     |
+|    JPA 기본편 - Proxy 까지 최대한 듣기     | Due date '2022/02/03' | 최승준 |     ✔️     |
+
