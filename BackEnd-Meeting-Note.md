@@ -37,4 +37,4 @@
 |                내용                 |                      비고                       | 담당자 | 완료 여부 |
 | :---------------------------------: | :---------------------------------------------: | :----: | :-------: |
 | ERD 설계 - 유저 로그인               |https://github.com/dnd-side-project/dnd-6th-7-worry-record-service/issues/3 | ALL |     ✔️     |
-| Spring Security + JWT를 사용해서 OAuth2 Kakao Login 구현  |  https://github.com/dnd-side-project/dnd-6th-7-worry-record-service/issues/4 | ALL |  ❌  |
+| Spring Security + JWT를 사용해서 OAuth2 Kakao Login 구현  |  https://github.com/dnd-side-project/dnd-6th-7-worry-record-service/issues/4 | ALL |  ✔️  |
